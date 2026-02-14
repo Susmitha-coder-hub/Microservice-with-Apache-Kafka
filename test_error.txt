@@ -1,0 +1,86 @@
+﻿node.exe : FAIL tests/unit/UserEvent.test.js
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" 
+"C:\Users\susmi\AppData\Roaming\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (FAIL 
+te    sts/unit/UserEvent.test.js:String) [], 
+RemoteExc    eption
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  ΓùÅ Test suite failed to run
+
+    Jest encountered an unexpected token
+
+    Jest failed to parse a file. This happens e.g. 
+when your code or its dependencies use 
+non-standard JavaScript syntax, or when Jest is 
+not configured to support such syntax.
+
+    Out of the box Jest supports Babel, which will 
+be used to transform your files into valid JS 
+based on your Babel configuration.
+
+    By default "node_modules" folder is ignored by 
+transformers.
+
+    Here's what you can do:
+     ΓÇó If you are trying to use ECMAScript 
+Modules, see 
+https://jestjs.io/docs/ecmascript-modules for how 
+to enable it.
+     ΓÇó If you are trying to use TypeScript, see h
+ttps://jestjs.io/docs/getting-started#using-typescr
+ipt
+     ΓÇó To have some of your "node_modules" files 
+transformed, you can specify a custom 
+"transformIgnorePatterns" in your config.
+     ΓÇó If you need a custom transformation, 
+specify a "transform" option in your config.
+     ΓÇó If you simply want to mock your non-JS 
+modules (e.g. binary assets) you can stub them out 
+with the "moduleNameMapper" config option.
+
+    You'll find more details and examples of these 
+config options in the docs:
+    https://jestjs.io/docs/configuration
+    For information about custom transformations, 
+see:
+    https://jestjs.io/docs/code-transformation
+
+    Details:
+
+    C:\Users\susmi\kako\node_modules\uuid\dist-node
+\index.js:1
+    export { default as MAX } from './max.js';
+    ^^^^^^
+
+    SyntaxError: Unexpected token 'export'
+
+    [0m[31m[1m>[22m[39m[90m 1 |[39m 
+[36mconst[39m { v4[33m:[39m uuidv4 } 
+[33m=[39m require([32m'uuid'[39m)[33m;[39m
+     [90m   |[39m                        
+[31m[1m^[22m[39m
+     [90m 2 |[39m
+     [90m 3 |[39m [36mclass[39m 
+[33mUserEvent[39m {
+     [90m 4 |[39m   constructor({ 
+userId[33m,[39m eventType[33m,[39m payload 
+[33m=[39m {}[33m,[39m eventId[33m,[39m 
+timestamp }) {[0m
+
+      at Runtime.createScriptFromCode 
+(node_modules/jest-runtime/build/index.js:1318:40)
+      at Object.require 
+(src/models/UserEvent.js:1:24)
+      at Object.require 
+(tests/unit/UserEvent.test.js:1:19)
+
+Test Suites: 1 failed, 1 total
+Tests:       0 total
+Snapshots:   0 total
+Time:        0.321 s
+Ran all test suites matching 
+tests/unit/UserEvent.test.js.
